@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Glorys Gym - Entrena al máximo</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Montserrat', sans-serif;
+            background-color: #0d0d0d;
+            color: #fff;
+        }
+
+        /* HEADER */
+        header {
+            background: linear-gradient(90deg, #ff004c, #ff2e63);
+            padding: 50px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 60px;
+            font-weight: 900;
+        }
+
+        header p {
+            margin-top: 10px;
+            font-size: 22px;
+            font-weight: 300;
+        }
+
+        /* NAV */
+        nav {
+            background-color: #111;
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav a {
+            color: #ff2e63;
+            margin: 0 25px;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: 700;
+        }
+
+        nav a:hover {
+            color: #fff;
+        }
+
+        /* HERO */
+        .hero {
+            background-image: url('https://images.unsplash.com/photo-1558611848-73f7eb4001a1');
+            background-size: cover;
+            background-position: center;
+            height: 500px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 55px;
+            font-weight: 900;
+            text-shadow: 3px 3px 10px black;
+            letter-spacing: 2px;
+        }
+
+        /* SECTIONS */
+        .section {
+            padding: 70px 20px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .section h2 {
+            font-size: 45px;
+            color: #ff2e63;
+            margin-bottom: 40px;
+            text-align: center;
+            font-weight: 900;
+        }
+
+        /* CARDS */
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background-color: #1a1a1a;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 0 20px rgba(255, 0, 76, 0.2);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+        }
+
+        .card h3 {
+            color: #ff2e63;
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        /* HORARIOS */
+        .horario-box {
+            background-color: #1a1a1a;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 0 20px rgba(255, 0, 76, 0.2);
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .horario-box h3 {
+            color: #ff2e63;
+            font-size: 30px;
+        }
+
+        .horario-box p {
+            font-size: 20px;
+        }
+
+        /* ENTRENADORES */
+        .trainer {
+            display: flex;
+            gap: 20px;
+            background-color: #1a1a1a;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 0 20px rgba(255, 0, 76, 0.2);
+            margin-bottom: 25px;
+        }
+
+        .trainer img {
+            width: 180px;
+            height: 180px;
+            border-radius: 12px;
+            object-fit: cover;
+        }
+
+        .trainer-info h3 {
+            color: #ff2e63;
+            font-size: 28px;
+            margin: 0;
+        }
+
+        .trainer-info p {
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        /* CONTACTO */
+        .contacto p {
+            font-size: 22px;
+            text-align: center;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: #000;
+            text-align: center;
+            padding: 25px;
+            margin-top: 40px;
+            color: #aaa;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<header id="inicio">
+    <h1>Glorys Gym</h1>
+    <p>Fuerza, disciplina y resultados reales</p>
+</header>
+
+<nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#horarios">Horarios</a>
+    <a href="#entrenadores">Entrenadores</a>
+    <a href="#contacto">Contacto</a>
+</nav>
+
+<div class="hero">
+    ¡Entrena como un campeón!
+</div>
+
+<!-- SERVICIOS -->
+<div class="section" id="servicios">
+    <h2>Servicios</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Musculación</h3>
+            <p>Zona completa con máquinas premium, mancuernas, racks y equipamiento profesional.</p>
+        </div>
+        <div class="card">
+            <h3>Clases dirigidas</h3>
+            <p>Crossfit, boxeo, spinning, yoga, pilates, HIIT y más.</p>
+        </div>
+        <div class="card">
+            <h3>Entrenamiento personal</h3>
+            <p>Entrenadores certificados que diseñan tu plan a medida.</p>
+        </div>
+        <div class="card">
+            <h3>Nutrición deportiva</h3>
+            <p>Planes nutricionales personalizados para maximizar tus resultados.</p>
+        </div>
+    </div>
+</div>
+
+<!-- HORARIOS -->
+<div class="section" id="horarios">
+    <h2>Horarios</h2>
+
+    <div class="horario-box">
+        <h3>Horario general</h3>
+        <p>Lunes a Viernes: 6:00 - 23:00</p>
+        <p>Sábados: 8:00 - 20:00</p>
+        <p>Domingos: 9:00 - 15:00</p>
+    </div>
+
+    <div class="horario-box">
+        <h3>Clases</h3>
+        <p>Crossfit: 10:00 / 18:00</p>
+        <p>Boxeo: 12:00 / 20:00</p>
+        <p>Yoga: 9:00 / 19:00</p>
+    </div>
+</div>
+
+<!-- ENTRENADORES -->
+<div class="section" id="entrenadores">
+    <h2>Entrenadores</h2>
+
+    <div class="trainer">
+        <img src="https://images.unsplash.com/photo-1598971639058-5c1b9f1a5f3b" alt="Entrenadora">
+        <div class="trainer-info">
+            <h3>Laura – Crossfit</h3>
+            <p>10 años de experiencia en alto rendimiento. Especialista en fuerza y acondicionamiento.</p>
+        </div>
+    </div>
+
+    <div class="trainer">
+        <img src="https://images.unsplash.com/photo-1599058917212-d750089bc07e" alt="Entrenador">
+        <div class="trainer-info">
+            <h3>Marco – Boxeo</h3>
+            <p>Excompetidor profesional. Entrenamientos intensivos para mejorar técnica y potencia.</p>
+        </div>
+    </div>
+
+    <div class="trainer">
+        <img src="https://images.unsplash.com/photo-1594737625785-c0f49a598a49" alt="Entrenadora">
+        <div class="trainer-info">
+            <h3>Sara – Yoga</h3>
+            <p>Certificada internacionalmente. Enfoque en bienestar, flexibilidad y control corporal.</p>
+        </div>
+    </div>
+</div>
+
+<!-- CONTACTO -->
+<div class="section contacto" id="contacto">
+    <h2>Contacto</h2>
+    <p>📍 Calle Fitness 24, Madrid</p>
+    <p>📞 600 123 456</p>
+    <p>📧 info@glorysgym.com</p>
+</div>
+
+<footer>
+    © 2026 Glorys Gym — Todos los derechos reservados
+</footer>
+
+</body>
+</html>
